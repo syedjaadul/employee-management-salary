@@ -36,7 +36,9 @@ This personal portfolio project focuses on employee management, workforce distri
 Microsoft Power BI Desktop, HR analytics, data visualization, KPI reporting, comparative analysis and MIS reporting.
 
 ## Dashboard Preview
-The dashboard PDF is pending upload.
+[View the Employee Management & Salary Analytics dashboard (PDF)](./Employee_Management_Salary.pdf)
+
+This PDF is a static export of the interactive Power BI report.
 
 ## Data and Limitations
 This is a personal practice project. Numerical KPI values and detailed findings have not been reverified against the original dashboard export and are not stated here. The original PBIX file and source dataset are not included. Recommendations represent proposed analytical steps rather than verified findings.
